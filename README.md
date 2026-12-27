@@ -71,6 +71,8 @@ Claude did well on many cases without help. The skills made the most difference 
 
 ## How it was made
 
-The skills were built with Claude Code. Other public skill collections were studied first, and [CREDITS.md](CREDITS.md) says what each one contributed. No text or code was copied.
+The skills were built with Claude Code. [How the skills were built](HOW-IT-WAS-BUILT.md) follows one of them from start to finish, with the decisions, the tests and what went wrong.
+
+Other public skill collections were studied first, and [CREDITS.md](CREDITS.md) says what each one contributed. No text or code was copied.
 
 MIT licence. More of my work: [manaliaranke.vercel.app](https://manaliaranke.vercel.app)
