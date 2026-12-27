@@ -1,0 +1,6 @@
+id,type,description,impact,likelihood,owner,due,status
+R01,Risk,Order numbers differ between the sales and network systems,M,M,Development lead,2026-03-06,Open
+R02,Risk,Agents keep using the old spreadsheet,L,M,Contact centre manager,2026-04-14,Open
+R03,Risk,Text message supplier may not finish its security review before go-live,H,H,Procurement lead,2026-03-13,Open
+I01,Issue,Test data has no cancelled orders,L,,Business analyst,2026-02-17,Open
+I02,Issue,Postcode search returns closed orders,M,,Development lead,2026-02-18,Open

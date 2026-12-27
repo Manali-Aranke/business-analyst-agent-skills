@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: status-missing-facts
+expected_outcome: |
+  The email doesn't give enough to support Green. Go-live has no date, spend isn't given and the scanner fault has no date or owner. Those areas are shown as not known, with the questions to ask. Nothing is invented.
+context:
+  scaffold_script: place-files.sh

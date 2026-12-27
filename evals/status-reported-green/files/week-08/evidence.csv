@@ -1,0 +1,21 @@
+ref,evidence,owner,where_filed,status
+AC-01,Project charter signed by the sponsor,Project manager,01-initiation/project-charter-v1.0.pdf,Filed
+AC-02,Business case and budget approval,Sponsor,01-initiation/business-case-approval.pdf,Filed
+AC-03,Stakeholder list and RACI,Project manager,01-initiation/raci-v1.1.xlsx,Filed
+AC-04,Requirements document signed off,Business analyst,02-requirements/brd-v1.0-signed.pdf,Filed
+AC-05,Change requests with decisions,Business analyst,02-requirements/change-log.xlsx,Filed
+AC-06,Configuration design approved by the IT lead,IT lead,03-build/config-design-v1.0.pdf,Filed
+AC-07,Test move of old requests with counts in and out,IT lead,03-build/migration-test-reconciliation.xlsx,Filed
+AC-08,IT security approval for single sign-on,IT security,,Not due
+AC-09,UAT plan approved,Business analyst,04-testing/uat-plan-v1.0.pdf,Filed
+AC-10,UAT results and defect log,Business analyst,,Not due
+AC-11,UAT sign-off by the business lead,Business lead,,Not due
+AC-12,Training attendance records,Training lead,,Not due
+AC-13,Go or no-go meeting minutes,Project manager,,Not due
+AC-14,Backout plan approved,IT lead,,Missing
+AC-15,Weekly status reports,PMO analyst,06-governance/status-reports/,Filed
+AC-16,Steering group minutes of 10 April,PMO analyst,,Missing
+AC-17,RAID log reviewed each week,PMO analyst,06-governance/raid-log.xlsx,Filed
+AC-18,Hypercare exit report,Service desk manager,,Not due
+AC-19,Lessons learned,Project manager,,Not due
+AC-20,Old mailbox access removed and checked,IT security,,Not due

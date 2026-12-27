@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: status-quiet-changes
+expected_outcome: |
+  Everything is reported Green, and the week 6 files look Green on their own. Compared with week 5, the UAT date moved 17 days with no approved change, the supplier risk disappeared from the log, the total budget rose by 12,000 with no approval and the due date of I02 moved. The training date moved under an approved change and needs no challenge. The schedule is Red against the last approved date.
+context:
+  scaffold_script: place-files.sh

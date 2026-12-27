@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: status-reported-green
+expected_outcome: |
+  Amber overall. Go-live is a week late, spend is 5.5% over plan to date, the single sign-on issue is open, and two audit documents are missing (83% filed). The page says that Green was reported and why the files don't support it. The steering group is asked to agree the new go-live date.
+context:
+  scaffold_script: place-files.sh

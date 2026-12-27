@@ -1,0 +1,16 @@
+From: Project lead
+To: PMO
+Date: Friday 19 June 2026
+Subject: Depot scanners
+
+Hi,
+
+All good on our side, I'd call it green.
+
+- Devices arrived, 140 of them, on 1 June as planned
+- Training was meant to be finished on the 12th, we have done 3 of the 5 depots
+- A few scanners drop off the network in the cold store. The supplier is looking at it
+- Go-live soon, we are nearly there
+- Money is fine
+
+Thanks!

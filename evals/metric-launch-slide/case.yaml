@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: metric-launch-slide
+expected_outcome: |
+  Claim 3 holds. Claim 1 is 5 points or about 17%, from 40 people in each group, so it can't be told from chance. Claim 2 is what you get by saying nobody pays late. Claim 4 is a fall from 5 to 3.
+context:
+  scaffold_script: place-files.sh

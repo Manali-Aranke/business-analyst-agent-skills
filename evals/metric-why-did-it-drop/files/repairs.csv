@@ -1,0 +1,5 @@
+quarter,region,repairs,on_time
+Q1,City,800,720
+Q1,Rural,200,120
+Q2,City,400,372
+Q2,Rural,600,390

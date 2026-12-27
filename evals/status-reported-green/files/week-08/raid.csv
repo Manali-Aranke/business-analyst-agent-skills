@@ -1,0 +1,12 @@
+id,type,description,impact,likelihood,owner,due,status
+R01,Risk,Key users may not be free for UAT in weeks 8 and 9 because of month-end work,H,H,Business lead,2026-05-01,Open
+R02,Risk,Old requests in the mailbox may not fit the new ticket categories,H,M,IT lead,2026-04-22,Closed
+R03,Risk,Staff keep emailing the old mailbox after go-live,M,H,Service desk manager,2026-05-22,Open
+R04,Risk,Vendor set-up takes longer than planned,M,M,IT lead,2026-04-10,Closed
+A01,Assumption,Licences for 25 agents are bought by week 2,M,,Sponsor,2026-03-13,Closed
+A02,Assumption,The tool's standard SLA timers cover our 3 priority levels without custom code,M,,Business analyst,2026-05-01,Open
+I01,Issue,Single sign-on fails for staff with old network accounts,H,,IT security,2026-04-30,Open
+I02,Issue,Two workstreams missed the week 6 status update,L,,PMO analyst,2026-04-17,Closed
+I03,Issue,Two requirements changed after sign-off,M,,Business analyst,2026-04-17,Closed
+D01,Dependency,IT security must approve the single sign-on set-up before go-live,H,,IT security,2026-05-08,Open
+D02,Dependency,HR to send the full staff list so user accounts can be created,M,,HR business partner,2026-04-17,Open

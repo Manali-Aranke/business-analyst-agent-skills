@@ -1,0 +1,26 @@
+{
+  "name": "Harbourline Broadband: customer order tracker",
+  "report_date": "2026-02-20",
+  "budget": {
+    "currency": "£",
+    "total": 92000,
+    "planned_to_date": 48000,
+    "actual_to_date": 47500
+  },
+  "set_by_hand": {
+    "scope": {
+      "colour": "Green",
+      "why": "No change this week"
+    },
+    "resources": {
+      "colour": "Green",
+      "why": "Team is complete"
+    }
+  },
+  "reported": {
+    "overall": "Green",
+    "schedule": "Green",
+    "budget": "Green"
+  },
+  "overrides": []
+}

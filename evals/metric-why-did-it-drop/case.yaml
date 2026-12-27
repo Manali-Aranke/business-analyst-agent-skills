@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: metric-why-did-it-drop
+expected_outcome: |
+  The service didn't get worse. Both regions improved, city from 90% to 93% and rural from 60% to 65%. Rural repairs went from 20% to 60% of the volume, and they are the harder ones.
+context:
+  scaffold_script: place-files.sh

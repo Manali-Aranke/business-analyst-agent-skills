@@ -1,0 +1,11 @@
+id,milestone,owner,planned,forecast,actual
+M01,Project charter approved,Project manager,2026-03-06,2026-03-06,2026-03-06
+M02,Requirements signed off,Business analyst,2026-03-20,2026-03-20,2026-03-20
+M03,Tool set up and configured,IT lead and vendor,2026-04-10,2026-04-15,2026-04-15
+M04,Open requests moved to test system,IT lead,2026-04-17,2026-04-22,2026-04-22
+M05,UAT complete and signed off,Business analyst,2026-05-01,2026-05-08,
+M06,Staff training complete,Training lead,2026-05-08,2026-05-08,
+M07,Go or no-go decision,Steering group,2026-05-08,2026-05-15,
+M08,Go-live,Project manager,2026-05-15,2026-05-22,
+M09,Hypercare ends,Service desk manager,2026-05-29,2026-06-05,
+M10,Project closed,Project manager,2026-05-29,2026-06-05,
