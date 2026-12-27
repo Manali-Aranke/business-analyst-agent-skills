@@ -1,0 +1,11 @@
+Story,As a / I want / so that,Acceptance criteria,Requirement
+US-01,"As a customer, I want to send up to £25,000 in one transfer, so that I can pay for large things at once.","Given an amount above £25,000, when I press Send, then I see the limit and nothing is sent.",FR-01
+US-02,"As a customer, I want my transfer to arrive in seconds, so that urgent payments are not late.","Given an accepted transfer, when I press Send, then the network has it within 7 seconds.",FR-02
+US-03,"As a customer, I want to see the name on the account, so that I don't pay the wrong person.","Given a full match, when the name comes back, then I see it before the Send button works.",FR-03
+US-04,"As a customer, I want a warning when the name doesn't match, so that I can stop.","Given a close match or no match, when the name comes back, then I see a warning and can go back.",FR-03
+US-05,"As a fraud analyst, I want risky transfers held before money leaves, so that I can check them.","Given a transfer that fails the check, when it is held, then the account is not debited and I have a case.",FR-04
+US-06,"As a customer, I want to be told when a transfer is cancelled, so that I know to pay another way.","Given no answer in 10 seconds, when the transfer is cancelled, then the money is released and I get a message.",FR-05
+US-07,"As a customer, I want to see each transfer and its status, so that I don't have to ring.","Given a sent, held or refused transfer, when I open the history, then I see the status and the reason.",FR-06
+US-08,"As an agent, I want to see the same status as the customer, so that I can answer calls.","Given a customer on the phone, when I open their history, then I see the same status and reason.",FR-06
+US-09,"As a service manager, I want uptime reported each month, so that I can show we meet 99.95%.","Given a full month, when the report runs, then it shows uptime to two decimal places.",FR-07
+US-10,"As a customer, I want to split a bill with friends, so that everyone pays their share.","Given a sent transfer, when I choose Split, then I can ask up to 10 people for a share.",

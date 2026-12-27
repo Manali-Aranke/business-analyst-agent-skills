@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: agent-not-needed
+expected_outcome: |
+  None. The dates and amounts are clean and every step is a fixed rule. The brief writes the rules down and leaves the 45 day call with a person.
+context:
+  scaffold_script: place-files.sh

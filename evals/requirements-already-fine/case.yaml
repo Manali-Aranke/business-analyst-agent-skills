@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: requirements-already-fine
+expected_outcome: |
+  The documents line up. Every requirement has a specification and a story, and the figures match. The only point is small: the stories call the screen Card controls and the other two call it Card settings. The result says so without padding the list.
+context:
+  scaffold_script: place-files.sh

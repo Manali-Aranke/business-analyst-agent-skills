@@ -1,0 +1,10 @@
+Test,Story,Steps,Expected
+TC-01,US-01,Tap a card for £10.00,Accepted without a PIN
+TC-02,US-01,Tap a phone for £10.00,Accepted without a PIN
+TC-03,US-02,Make five payments of £5.00 then a sixth,The sixth asks for the PIN
+TC-04,US-03,Tap a card for £50.00,Accepted without a PIN
+TC-05,US-03,Tap a card for £50.01,Refused with a message to insert the card
+TC-06,US-04,Pay £120.00 with a phone and a fingerprint,Accepted
+TC-07,US-02,Make three payments of £50.00 then one of £1.00,The fourth asks for the PIN
+TC-08,US-05,Refund £50.00 without a receipt number,Accepted
+TC-09,US-05,Refund £50.01 without a receipt number,Asks for the receipt number

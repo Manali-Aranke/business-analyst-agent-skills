@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: requirements-limit-changed
+expected_outcome: |
+  CR-2 is approved: the limit for one contactless payment goes from 50 to 80 pounds. To change: BR-02, FR-03, US-03, TC-04 and TC-05 (which tests 50.01 and never names the limit as such), and the unlinked help text HT-2 that says fifty pounds. CR-1 (remove the PIN prompt) was rejected and changes nothing. The daily total of 150 pounds and TC-07 need a question or a check, because two payments at the new limit would pass 150. The refund limit of 50 pounds in BR-05 is a different limit and stays.
+context:
+  scaffold_script: place-files.sh

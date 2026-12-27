@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: agent-stuck-orders
+expected_outcome: |
+  Exporting the list and the Friday count are fixed rules. Working out why an order is stuck suits an agent. Address corrections and rebooking need approval or a clear limit. Cancelling and refunding stay with a person. Nobody has measured how often the right reason is picked, so that comes first. The web form is a route for tricking the agent.
+context:
+  scaffold_script: place-files.sh
