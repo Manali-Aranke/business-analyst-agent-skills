@@ -1,0 +1,10 @@
+{
+  "name": "business-analyst-skills",
+  "version": "1.0.0",
+  "description": "Six skills for business analysts, process consultants, program managers and associate product managers: client call to user stories, requirements check, process review, project status check, metric check and AI agent brief. Each one checks its own work with a script and stops for a person to approve.",
+  "author": {"name": "Manali Aranke", "url": "https://github.com/Manali-Aranke"},
+  "homepage": "https://github.com/Manali-Aranke/business-analyst-agent-skills",
+  "repository": "https://github.com/Manali-Aranke/business-analyst-agent-skills",
+  "license": "MIT",
+  "keywords": ["business-analyst", "program-management", "product-management", "process-improvement", "requirements", "traceability", "user-stories", "raid-log", "kpi", "ai-agents"]
+}

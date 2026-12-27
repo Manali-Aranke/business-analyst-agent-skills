@@ -1,0 +1,12 @@
+{
+  "name": "manali-aranke",
+  "description": "Skills for business analysts, process consultants, program managers and associate product managers",
+  "owner": {"name": "Manali Aranke"},
+  "plugins": [
+    {
+      "name": "business-analyst-skills",
+      "source": "./",
+      "description": "Client call to user stories, requirements check, process review, project status check, metric check and AI agent brief"
+    }
+  ]
+}
