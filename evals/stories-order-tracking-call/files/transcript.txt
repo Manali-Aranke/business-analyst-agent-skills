@@ -1,0 +1,41 @@
+Discovery call: fibre order tracking
+Harbourline Broadband, 14 January 2026
+On the call: Priya (Head of Orders), Tom (Contact Centre Manager), Elena (Billing Lead), Analyst
+
+Analyst: Thanks for joining. Priya, what made you ask for this now?
+Priya: Customers order fibre and then hear nothing. They ring us to ask where the order is, and my team can't tell them either.
+Tom: About 40 percent of our calls last month were "where is my order". Forty, can you imagine.
+Analyst: What would you like a customer to see?
+Priya: The stage the order is at. Placed, survey booked, engineer booked, live. Those four, nothing fancier.
+Tom: And it has to load quickly, people give up otherwise.
+Analyst: How quickly?
+Tom: I don't know. Quick. Like any normal website.
+Priya: We should send a message when the stage changes. Text and email.
+Tom: Email bounces all the time with us.
+Priya: OK, then just text for the first release. Email can wait.
+Analyst: So text only for release one?
+Priya: Yes. Text only.
+Analyst: When an engineer visit moves, what happens?
+Tom: Nothing happens, that's the problem. The customer takes a day off and nobody comes.
+Priya: They need to be told at least 24 hours before if the visit moves.
+Tom: 24 is no good for someone who booked leave. I'd say 48.
+Priya: Let's come back to that one.
+Analyst: Noted. What does your own team need?
+Tom: My agents want a dropdown with all the orders in it.
+Analyst: What would they do with the dropdown?
+Tom: Find the customer's order while they're on the phone. They have the order number or the postcode, usually.
+Priya: Orders that sit in one stage too long should come up by themselves. Nobody looks for them today.
+Analyst: How long is too long?
+Priya: For survey booked, 5 working days. For the others I'd need to check with the field team.
+Elena: Can I add something? Sorry, I have to drop in two minutes.
+Elena: Last quarter we sent first bills to people whose line wasn't even on yet. That can't happen again.
+Analyst: So billing starts only when the line is live?
+Elena: When the line is live and tested, yes. The engineer's test result is what we go by.
+Tom: We had a lady on Monday, Mrs Whitlock, 07700 900142, billed twice and no line. Awful.
+Priya: One day I'd love customers to do all this in an app.
+Analyst: Is the app part of this release?
+Priya: No, no. Next year maybe.
+Analyst: Who signs off the stages with the field team?
+Priya: That's me. I'll get you the other time limits by Friday.
+Tom: Did anyone watch the match last night?
+Analyst: I'll send the stories for you to check. Thanks all.

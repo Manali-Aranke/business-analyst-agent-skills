@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: process-no-times
+expected_outcome: |
+  The steps are mapped and the gaps are shown: nobody owns a complaint after it is passed on, and the closing rule is unclear. No times are invented and no percentage is given. The result says what to measure and how, so that the slide can be filled in later.
+context:
+  scaffold_script: place-files.sh

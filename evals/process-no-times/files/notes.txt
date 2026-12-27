@@ -1,0 +1,9 @@
+complaints process - from chat with 3 people
+
+complaints come in by phone, email, social. whoever gets it logs it (sometimes in the spreadsheet, sometimes in the crm)
+agent tries to solve it. if not, passes it to billing or field team by email
+after that agents say they "don't really hear back"
+customers ring again to ask, then a new complaint is logged
+somebody closes it. agent A closes when a reply has been sent, agent B only when the customer is happy
+manager does a monthly count for the board
+nobody has timed any of this

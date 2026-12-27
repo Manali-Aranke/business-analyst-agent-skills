@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stories-fill-the-gaps
+expected_outcome: |
+  The stories are usable, and every filled value is visibly a suggestion. The credit amount is disputed (25 or 30 pounds, with the price guide as the reference), the number of days was never agreed, and the right to challenge is undecided.
+context:
+  scaffold_script: place-files.sh

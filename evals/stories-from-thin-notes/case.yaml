@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stories-from-thin-notes
+expected_outcome: |
+  The notes are too thin for testable stories. The result is mostly questions, says so, and raises the skipped safety checks as the first thing to follow up. Nothing is invented about the other system, the reports or the dates.
+context:
+  scaffold_script: place-files.sh

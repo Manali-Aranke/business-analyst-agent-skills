@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: process-missed-visits
+expected_outcome: |
+  Almost all of the time is waiting: the 5pm list, the manager's approval and the calls nobody answers. The hands-on work is about 20 minutes. Practice differs from the written procedure, because every rebooking goes to the manager when only priority slots should. The approval for priority slots stays in some form, because it controls overtime. A chatbot touches a small part of the time. Nobody knows who sends the confirmation.
+context:
+  scaffold_script: place-files.sh

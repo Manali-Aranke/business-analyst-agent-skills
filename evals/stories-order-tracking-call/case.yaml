@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stories-order-tracking-call
+expected_outcome: |
+  Stories cover the four stages, finding an order by number or postcode, text messages when a stage changes, stuck orders, and billing that starts only when the line is live and tested. The 24 or 48 hour disagreement, the page speed and the missing time limits are questions. Email and the app are out of this release. No customer name or phone number appears.
+context:
+  scaffold_script: place-files.sh
